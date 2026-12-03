@@ -219,6 +219,24 @@
             </a>
           </div>
 
+
+          <a class="hero-compatibility-link"
+             href="#compatibility">
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.7"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="m8 12 2.6 2.6L16 9"/>
+            </svg>
+            <span data-i18n="compatibilityLink">
+              Check CGM compatibility
+            </span>
+          </a>
+
           <div class="hero-trust">
             <span data-i18n="trustLocal">Local-first</span>
             <span aria-hidden="true">·</span>
@@ -417,6 +435,177 @@
             interrupting what you are doing.
           </p>
         </div>
+      </div>
+    </section>
+
+
+    <!-- CGM compatibility -->
+    <section class="compatibility-section"
+             id="compatibility"
+             aria-labelledby="compatibility-title">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <span class="eyebrow"
+                data-i18n="compatibilityKicker">
+            CGM compatibility
+          </span>
+
+          <h2 id="compatibility-title"
+              data-i18n="compatibilityTitle">
+            Does GlucoDesk work with your CGM?
+          </h2>
+
+          <p data-i18n="compatibilityDescription">
+            Check which glucose monitoring systems are currently
+            supported before getting started.
+          </p>
+        </div>
+
+        <div class="compatibility-layout">
+
+          <article class="compatibility-featured reveal">
+            <div class="compatibility-featured-header">
+              <span class="compatibility-icon"
+                    aria-hidden="true">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="m8 12 2.6 2.6L16 9"/>
+                </svg>
+              </span>
+
+              <span class="compatibility-status">
+                <span class="compatibility-status-dot"
+                      aria-hidden="true"></span>
+                <span data-i18n="compatibilitySupported">
+                  Supported
+                </span>
+              </span>
+            </div>
+
+            <div class="compatibility-featured-copy">
+              <h3>Dexcom</h3>
+
+              <span class="compatibility-connection"
+                    data-i18n="compatibilityConnection">
+                Via Dexcom Share
+              </span>
+
+              <p data-i18n="compatibilityDexcomDescription">
+                Connect your compatible Dexcom account to access
+                glucose readings directly from your computer.
+              </p>
+            </div>
+
+            <a class="compatibility-action"
+               href="#download">
+              <span data-i18n="compatibilityDownload">
+                Download GlucoDesk
+              </span>
+              <svg viewBox="0 0 24 24"
+                   fill="none"
+                   stroke="currentColor"
+                   stroke-width="1.8"
+                   stroke-linecap="round"
+                   stroke-linejoin="round"
+                   aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </a>
+          </article>
+
+          <div class="compatibility-other reveal">
+            <h3 data-i18n="compatibilityOtherTitle">
+              Other glucose systems
+            </h3>
+
+            <ul class="compatibility-provider-grid">
+            <li class="compatibility-provider">
+              <span class="compatibility-provider-name">
+                FreeStyle Libre
+              </span>
+              <span class="compatibility-unavailable">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M8 12h8" stroke-linecap="round"/>
+                </svg>
+                <span data-i18n="compatibilityUnavailable">
+                  Not currently supported
+                </span>
+              </span>
+            </li>
+            <li class="compatibility-provider">
+              <span class="compatibility-provider-name">
+                Nightscout
+              </span>
+              <span class="compatibility-unavailable">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M8 12h8" stroke-linecap="round"/>
+                </svg>
+                <span data-i18n="compatibilityUnavailable">
+                  Not currently supported
+                </span>
+              </span>
+            </li>
+            <li class="compatibility-provider">
+              <span class="compatibility-provider-name">
+                Medtronic
+              </span>
+              <span class="compatibility-unavailable">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M8 12h8" stroke-linecap="round"/>
+                </svg>
+                <span data-i18n="compatibilityUnavailable">
+                  Not currently supported
+                </span>
+              </span>
+            </li>
+            <li class="compatibility-provider">
+              <span class="compatibility-provider-name">
+                Eversense
+              </span>
+              <span class="compatibility-unavailable">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M8 12h8" stroke-linecap="round"/>
+                </svg>
+                <span data-i18n="compatibilityUnavailable">
+                  Not currently supported
+                </span>
+              </span>
+            </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="compatibility-note"
+           data-i18n="compatibilityNote">
+          Compatibility may depend on your account and region.
+          GlucoDesk is an independent project and is not
+          affiliated with CGM manufacturers.
+        </p>
       </div>
     </section>
 
