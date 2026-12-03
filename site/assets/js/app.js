@@ -8,6 +8,19 @@ const translations = {
     closeNavigationLabel: "Close navigation",
 
     navProduct: "Product",
+
+    compatibilityKicker: "CGM compatibility",
+    compatibilityTitle: "Does GlucoDesk work with your CGM?",
+    compatibilityDescription: "Check which glucose monitoring systems are currently supported before getting started.",
+    compatibilityLink: "Check CGM compatibility",
+    compatibilitySupported: "Supported",
+    compatibilityConnection: "Via Dexcom Share",
+    compatibilityDexcomDescription: "Connect your compatible Dexcom account to access glucose readings directly from your computer.",
+    compatibilityDownload: "Download GlucoDesk",
+    compatibilityOtherTitle: "Other glucose systems",
+    compatibilityUnavailable: "Not currently supported",
+    compatibilityNote: "Compatibility may depend on your account and region. GlucoDesk is an independent project and is not affiliated with CGM manufacturers.",
+
     navCarbGuide: "Carb guide",
     navPrivacy: "Privacy",
     navReviews: "Reviews",
@@ -250,6 +263,19 @@ const translations = {
     closeNavigationLabel: "Chiudi navigazione",
 
     navProduct: "Prodotto",
+
+    compatibilityKicker: "Compatibilità sensori",
+    compatibilityTitle: "GlucoDesk funziona con il tuo sensore?",
+    compatibilityDescription: "Scopri quali sistemi di monitoraggio della glicemia sono attualmente supportati prima di iniziare.",
+    compatibilityLink: "Verifica la compatibilità",
+    compatibilitySupported: "Supportato",
+    compatibilityConnection: "Tramite Dexcom Share",
+    compatibilityDexcomDescription: "Collega il tuo account Dexcom compatibile per consultare i valori della glicemia direttamente dal computer.",
+    compatibilityDownload: "Scarica GlucoDesk",
+    compatibilityOtherTitle: "Altri sistemi di monitoraggio",
+    compatibilityUnavailable: "Non ancora supportato",
+    compatibilityNote: "La compatibilità può dipendere dal tuo account e dalla regione. GlucoDesk è un progetto indipendente e non è affiliato ai produttori di sensori.",
+
     navCarbGuide: "Guida carboidrati",
     navPrivacy: "Privacy",
     navReviews: "Recensioni",
