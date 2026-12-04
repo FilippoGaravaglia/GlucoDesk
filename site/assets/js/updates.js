@@ -88,7 +88,7 @@ const translations = {
       "Your glucose, always in sight.",
 
     footerIndependent:
-      "Independent open-source project"
+      "Independent software project"
   },
 
   it: {
@@ -193,7 +193,7 @@ const translations = {
       "La tua glicemia, sempre in vista.",
 
     footerIndependent:
-      "Progetto open source indipendente"
+      "Progetto software indipendente"
   }
 };
 

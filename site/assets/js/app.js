@@ -29,7 +29,7 @@ const translations = {
     navSupport: "Support",
     navUpdates: "Updates",
 
-    heroBadge: "Free · Open source · macOS & Windows",
+    heroBadge: "Free · Independent · macOS & Windows",
     heroTitleOne: "Your glucose.",
     heroTitleTwo: "Always in sight.",
     heroDescription:
@@ -143,9 +143,9 @@ const translations = {
     privacyModeDescription:
       "Hide glucose values instantly during calls or presentations.",
 
-    privacyOpenTitle: "Open source",
+    privacyOpenTitle: "Local-first design",
     privacyOpenDescription:
-      "The code is public and available for inspection.",
+      "No GlucoDesk cloud is required for local glucose history.",
 
     founderKicker: "The story behind GlucoDesk",
     founderTitle: "Built from a real everyday need.",
@@ -172,10 +172,10 @@ const translations = {
       "Six 5-star ratings and one 4-star rating",
 
 
-    openSourceKicker: "Independent and open",
-    openSourceTitle: "Built in public. Free to use.",
+    openSourceKicker: "Independent by design",
+    openSourceTitle: "Independent. Free to use.",
     openSourceDescription:
-      "GlucoDesk is an independent open-source project designed to " +
+      "GlucoDesk is an independent software project designed to " +
       "complement official CGM applications, not replace them.",
     openSourceAction: "Explore the project",
 
@@ -231,10 +231,10 @@ const translations = {
     supportKicker: "Support the project",
     supportTitle: "Help GlucoDesk keep growing.",
     supportDescription:
-      "GlucoDesk is free and open source. If it makes your day a little " +
+      "GlucoDesk is free to use. If it makes your day a little " +
       "easier and you would like to support its development, you can make " +
       "a voluntary contribution.",
-    supportPrincipleFree: "GlucoDesk stays free and open source",
+    supportPrincipleFree: "Free to use",
     supportPrincipleOptional:
       "Supporting the project is completely optional",
     supportActionTitle: "Want to support GlucoDesk?",
@@ -253,7 +253,7 @@ const translations = {
       "diabetes applications, CGM systems or medical devices.",
 
     footerDescription: "Your glucose, always in sight.",
-    footerIndependent: "Independent open-source project"
+    footerIndependent: "Independent software project"
   },
 
   it: {
@@ -284,7 +284,7 @@ const translations = {
     navSupport: "Sostieni",
     navUpdates: "Aggiornamenti",
 
-    heroBadge: "Gratis · Open source · macOS e Windows",
+    heroBadge: "Gratis · Indipendente · macOS e Windows",
     heroTitleOne: "La tua glicemia.",
     heroTitleTwo: "Sempre in vista.",
     heroDescription:
@@ -398,9 +398,9 @@ const translations = {
     privacyModeDescription:
       "Nascondi subito i valori durante chiamate o presentazioni.",
 
-    privacyOpenTitle: "Open source",
+    privacyOpenTitle: "Approccio local-first",
     privacyOpenDescription:
-      "Il codice è pubblico e disponibile per essere consultato.",
+      "Non serve un cloud GlucoDesk per lo storico glicemico locale.",
 
     founderKicker: "La storia dietro GlucoDesk",
     founderTitle: "Nato da un'esigenza quotidiana reale.",
@@ -427,10 +427,10 @@ const translations = {
       "Sei valutazioni da 5 stelle e una da 4 stelle",
 
 
-    openSourceKicker: "Indipendente e aperto",
-    openSourceTitle: "Open source. Indipendente. Gratuito.",
+    openSourceKicker: "Indipendente per scelta",
+    openSourceTitle: "Indipendente. Gratuito.",
     openSourceDescription:
-      "GlucoDesk è un progetto open source indipendente pensato per " +
+      "GlucoDesk è un progetto software indipendente pensato per " +
       "affiancare le applicazioni CGM ufficiali, non per sostituirle.",
     openSourceAction: "Esplora il progetto",
 
@@ -490,10 +490,10 @@ const translations = {
     supportKicker: "Sostieni il progetto",
     supportTitle: "Aiuta GlucoDesk a crescere.",
     supportDescription:
-      "GlucoDesk è gratuito e open source. Se ti è utile nella vita " +
+      "GlucoDesk è gratuito. Se ti è utile nella vita " +
       "quotidiana e vuoi sostenere il suo sviluppo, puoi contribuire " +
       "liberamente al progetto.",
-    supportPrincipleFree: "GlucoDesk resterà gratuito e open source",
+    supportPrincipleFree: "Gratuito da utilizzare",
     supportPrincipleOptional:
       "Il supporto al progetto è completamente facoltativo",
     supportActionTitle: "Vuoi sostenere GlucoDesk?",
@@ -512,7 +512,7 @@ const translations = {
       "applicazioni per il diabete, sistemi CGM o dispositivi medici approvati.",
 
     footerDescription: "La tua glicemia, sempre in vista.",
-    footerIndependent: "Progetto open source indipendente"
+    footerIndependent: "Progetto software indipendente"
   }
 };
 
