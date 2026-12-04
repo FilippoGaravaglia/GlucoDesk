@@ -37,7 +37,6 @@ const translations = {
       "that matters visible while you work, without constantly reaching " +
       "for another device.",
     heroPrimaryAction: "Download GlucoDesk",
-    heroSecondaryAction: "View on GitHub",
 
     trustLocal: "Local-first",
     trustIndependent: "Independent",
@@ -155,7 +154,6 @@ const translations = {
       "discreet and less intrusive throughout the working day.",
     founderRole: "Software Engineer · Creator of GlucoDesk",
     founderLinkedIn: "LinkedIn profile",
-    founderGitHub: "GitHub profile",
     founderLinksLabel: "Author profiles",
     founderImageAlt:
       "Filippo Garavaglia, creator of GlucoDesk",
@@ -177,7 +175,6 @@ const translations = {
     openSourceDescription:
       "GlucoDesk is an independent software project designed to " +
       "complement official CGM applications, not replace them.",
-    openSourceAction: "Explore the project",
 
     downloadKicker: "v0.3.0-preview",
     downloadTitle: "Bring GlucoDesk to your desktop.",
@@ -221,11 +218,10 @@ const translations = {
     windowsInstallStepFive:
       "Follow the installation wizard and launch GlucoDesk from the Start Menu.",
     windowsInstallGuideSafety:
-      "Only continue if you downloaded GlucoDesk from the official website " +
-      "or GitHub repository.",
+      "Only continue if you downloaded GlucoDesk from the official website.",
     downloadNote:
-      "Current builds are unsigned preview releases distributed through " +
-      "the official GlucoDesk GitHub repository.",
+      "Current builds are unsigned preview releases available through " +
+      "the official GlucoDesk website.",
 
     safetyLabel: "Important",
     supportKicker: "Support the project",
@@ -292,7 +288,6 @@ const translations = {
       "informazioni che contano mentre lavori, senza dover controllare " +
       "continuamente un altro dispositivo.",
     heroPrimaryAction: "Scarica GlucoDesk",
-    heroSecondaryAction: "Guarda su GitHub",
 
     trustLocal: "Local-first",
     trustIndependent: "Indipendente",
@@ -410,7 +405,6 @@ const translations = {
       "semplice, discreto e meno invasivo durante la giornata lavorativa.",
     founderRole: "Software Engineer · Creatore di GlucoDesk",
     founderLinkedIn: "Profilo LinkedIn",
-    founderGitHub: "Profilo GitHub",
     founderLinksLabel: "Profili dell'autore",
     founderImageAlt:
       "Filippo Garavaglia, creatore di GlucoDesk",
@@ -432,7 +426,6 @@ const translations = {
     openSourceDescription:
       "GlucoDesk è un progetto software indipendente pensato per " +
       "affiancare le applicazioni CGM ufficiali, non per sostituirle.",
-    openSourceAction: "Esplora il progetto",
 
     downloadKicker: "v0.3.0-preview",
     downloadTitle: "Porta GlucoDesk sul tuo desktop.",
@@ -480,11 +473,10 @@ const translations = {
     windowsInstallStepFive:
       "Segui la procedura guidata e avvia GlucoDesk dal menu Start.",
     windowsInstallGuideSafety:
-      "Continua solo se hai scaricato GlucoDesk dal sito ufficiale o dal " +
-      "repository GitHub ufficiale.",
+      "Continua solo se hai scaricato GlucoDesk dal sito ufficiale.",
     downloadNote:
-      "Le build attuali sono preview non firmate distribuite attraverso " +
-      "il repository GitHub ufficiale di GlucoDesk.",
+      "Le versioni attuali sono preview non firmate disponibili sul " +
+      "sito ufficiale di GlucoDesk.",
 
     safetyLabel: "Importante",
     supportKicker: "Sostieni il progetto",

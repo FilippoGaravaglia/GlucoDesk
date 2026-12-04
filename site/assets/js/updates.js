@@ -78,11 +78,9 @@ const translations = {
       "This timeline will grow with GlucoDesk.",
 
     updatesNextDescription:
-      "Future releases will appear here with a concise, user-friendly summary. " +
-      "Full technical details will continue to live on GitHub.",
+      "Future releases will appear here with clear, user-friendly " +
+      "summaries of new features and improvements.",
 
-    updatesGitHubAction:
-      "Follow development",
 
     footerDescription:
       "Your glucose, always in sight.",
@@ -183,11 +181,9 @@ const translations = {
       "La timeline crescerà insieme a GlucoDesk.",
 
     updatesNextDescription:
-      "Le prossime release appariranno qui con un riepilogo breve e pensato " +
-      "per gli utenti. I dettagli tecnici completi resteranno disponibili su GitHub.",
+      "Le prossime versioni saranno presentate qui con riepiloghi chiari " +
+      "delle nuove funzionalità e dei miglioramenti.",
 
-    updatesGitHubAction:
-      "Segui lo sviluppo",
 
     footerDescription:
       "La tua glicemia, sempre in vista.",
