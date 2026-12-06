@@ -5943,3 +5943,231 @@ section {
       rgba(14, 165, 233, 0.025)
     );
 }
+
+/* GLUCODESK_SHOWCASE_FIX_V3
+   Dashboard & Diary: complete, readable product screenshots.
+   No cropping, perspective or decorative overlays.
+   --------------------------------------------------------- */
+
+.showcase-section .showcase-media {
+  position: relative;
+  display: block;
+
+  width: 100%;
+  height: auto;
+  min-height: 0;
+
+  padding: 10px;
+  overflow: hidden;
+
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 24px;
+
+  background: linear-gradient(
+    145deg,
+    #102033,
+    #0b1829
+  );
+
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* Restore natural image sizing and positioning. */
+
+.showcase-section .showcase-media img {
+  position: relative;
+
+  top: auto;
+  right: auto;
+  bottom: auto;
+  left: auto;
+
+  inset: auto;
+
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+
+  margin: 0;
+
+  object-fit: contain;
+  object-position: center;
+
+  border-radius: 15px;
+
+  transform: none;
+  filter: none;
+
+  box-shadow: none;
+
+  transition: none;
+}
+
+/* Remove the artificial dark gradient. */
+
+.showcase-section .showcase-media::after {
+  content: none;
+}
+
+/* Remove the additional glow from the previous polish. */
+
+.showcase-section .showcase-media::before {
+  content: none;
+}
+
+/* Disable hover zoom / perspective for product screenshots. */
+
+@media (hover: hover) {
+  .showcase-section .showcase-media:hover img {
+    transform: none;
+    filter: none;
+  }
+}
+
+/* Tablet and mobile. */
+
+@media (max-width: 900px) {
+  .showcase-section .showcase-media {
+    min-height: 0;
+    padding: 8px;
+    border-radius: 20px;
+  }
+
+  .showcase-section .showcase-media img {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    transform: none;
+    border-radius: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .showcase-section .showcase-media {
+    padding: 5px;
+    border-radius: 16px;
+  }
+
+  .showcase-section .showcase-media img {
+    border-radius: 11px;
+  }
+}
+
+/* Accessibility. */
+
+@media (prefers-reduced-motion: reduce) {
+  .showcase-section .showcase-media img {
+    transform: none;
+    transition: none;
+  }
+}
+
+/* =========================================================
+   GLUCODESK CARB GUIDE VISUAL FIX V3
+   Match Dashboard and Diary screenshot presentation.
+   Preserve existing HTML and real product screenshot.
+   ========================================================= */
+
+.carb-guide-section .carb-guide-frame {
+  position: relative;
+  width: 100%;
+  max-width: 820px;
+  height: auto;
+  padding: 0;
+  overflow: hidden;
+
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 24px;
+
+  background: linear-gradient(
+    145deg,
+    #102033,
+    #0b1829
+  );
+
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+  transform: none;
+  transition: none;
+}
+
+/* Restore full screenshot visibility. */
+
+.carb-guide-section .carb-guide-frame > img {
+  position: relative;
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+
+  margin: 0;
+  padding: 0;
+
+  object-fit: contain;
+  object-position: center;
+
+  transform: none;
+  filter: none;
+  box-shadow: none;
+
+  transition: none;
+}
+
+/* Remove decorative overlays and excessive glow. */
+
+.carb-guide-section .carb-guide-frame::before,
+.carb-guide-section .carb-guide-frame::after,
+.carb-guide-section .carb-guide-frame-glow {
+  display: none;
+}
+
+/* Preserve the original window bar. */
+
+.carb-guide-section .carb-guide-window-bar {
+  position: relative;
+  z-index: 1;
+  height: 44px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+/* No zoom or rotation on hover. */
+
+@media (hover: hover) {
+  .carb-guide-section .carb-guide-frame:hover,
+  .carb-guide-section .carb-guide-frame:hover > img {
+    transform: none;
+    filter: none;
+  }
+}
+
+/* Responsive consistency. */
+
+@media (max-width: 760px) {
+  .carb-guide-section .carb-guide-frame {
+    max-width: 100%;
+    border-radius: 18px;
+  }
+
+  .carb-guide-section .carb-guide-window-bar {
+    height: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carb-guide-section .carb-guide-frame,
+  .carb-guide-section .carb-guide-frame > img {
+    transform: none;
+    transition: none;
+  }
+}
+
