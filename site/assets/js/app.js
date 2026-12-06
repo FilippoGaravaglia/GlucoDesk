@@ -19,6 +19,7 @@ const translations = {
     compatibilityDownload: "Download GlucoDesk",
     compatibilityOtherTitle: "Other glucose systems",
     compatibilityUnavailable: "Not currently supported",
+    compatibilityComingSoon: "Coming soon",
     compatibilityNote: "Compatibility may depend on your account and region. GlucoDesk is an independent project and is not affiliated with CGM manufacturers.",
 
     navCarbGuide: "Carb guide",
@@ -270,6 +271,7 @@ const translations = {
     compatibilityDownload: "Scarica GlucoDesk",
     compatibilityOtherTitle: "Altri sistemi di monitoraggio",
     compatibilityUnavailable: "Non ancora supportato",
+    compatibilityComingSoon: "Disponibile a breve",
     compatibilityNote: "La compatibilità può dipendere dal tuo account e dalla regione. GlucoDesk è un progetto indipendente e non è affiliato ai produttori di sensori.",
 
     navCarbGuide: "Guida carboidrati",

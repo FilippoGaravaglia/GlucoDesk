@@ -555,3 +555,113 @@
     transition: none;
   }
 }
+/* GLUCODESK_UPCOMING_TIMELINE_V1
+   Keeps upcoming work inside the existing release timeline.
+   --------------------------------------------------------- */
+
+.updates-entry-upcoming .updates-release-card {
+  cursor: default;
+}
+
+.updates-upcoming-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.updates-entry-upcoming .updates-release-summary {
+  cursor: default;
+}
+
+.updates-entry-upcoming .updates-release-main {
+  max-width: 760px;
+}
+
+.updates-entry-upcoming .updates-release-main h2 {
+  margin-top: 12px;
+}
+
+.updates-marker-soon {
+  border-color: rgba(56, 189, 248, 0.42);
+  color: #67d4ff;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(14, 165, 233, 0.18),
+      rgba(14, 165, 233, 0.07)
+    );
+  box-shadow:
+    0 0 0 7px rgba(14, 165, 233, 0.035);
+}
+
+.updates-marker-next {
+  border-color: rgba(148, 163, 184, 0.24);
+  color: var(--text-soft);
+  background: rgba(148, 163, 184, 0.055);
+}
+
+.updates-release-status-soon {
+  border-color: rgba(56, 189, 248, 0.28);
+  color: #67d4ff;
+  background: rgba(14, 165, 233, 0.08);
+}
+
+.updates-entry-upcoming .updates-release-card {
+  border-color: rgba(148, 163, 184, 0.13);
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.025),
+      rgba(255, 255, 255, 0.01)
+    );
+  box-shadow: none;
+}
+
+.updates-entry-upcoming:first-of-type .updates-release-card {
+  border-color: rgba(56, 189, 248, 0.17);
+}
+
+@media (hover: hover) {
+  .updates-entry-upcoming .updates-release-card:hover {
+    border-color: rgba(148, 163, 184, 0.22);
+  }
+
+  .updates-entry-upcoming:first-of-type .updates-release-card:hover {
+    border-color: rgba(56, 189, 248, 0.27);
+  }
+}
+
+/* =========================================================
+   GLUCODESK TIMELINE CONSISTENCY V2
+   Consistent spacing and appearance across releases.
+   ========================================================= */
+
+.updates-timeline > .updates-entry {
+  margin-bottom: 32px;
+}
+
+.updates-timeline > .updates-entry:last-child {
+  margin-bottom: 0;
+}
+
+.updates-timeline > .updates-entry > .updates-release-card {
+  background: linear-gradient(
+    145deg,
+    #102438 0%,
+    #0b1c2e 100%
+  );
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  border-radius: 24px;
+  box-shadow:
+    0 16px 48px rgba(0, 0, 0, 0.13),
+    inset 0 1px 0 rgba(255, 255, 255, 0.025);
+}
+
+@media (max-width: 760px) {
+  .updates-timeline > .updates-entry {
+    margin-bottom: 24px;
+  }
+
+  .updates-timeline > .updates-entry > .updates-release-card {
+    border-radius: 20px;
+  }
+}

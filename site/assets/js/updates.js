@@ -71,6 +71,39 @@ const translations = {
     releaseDownload:
       "Download GlucoDesk",
 
+    upcomingReleaseTitle:
+      "Nightscout and predictive notifications",
+
+    upcomingReleaseSummary:
+      "Two new features are coming to GlucoDesk, expanding CGM " +
+      "connectivity and everyday glucose awareness.",
+
+    nightscoutUpcomingMarker:
+      "SOON",
+
+    nightscoutUpcomingBadge:
+      "Coming soon",
+
+    nightscoutUpcomingTitle:
+      "Nightscout support",
+
+    nightscoutUpcomingSummary:
+      "Connect GlucoDesk to your Nightscout instance and use live glucose, " +
+      "local history and the desktop experience with a broader range of CGM setups.",
+
+    predictiveUpcomingMarker:
+      "NEXT",
+
+    predictiveUpcomingBadge:
+      "In development",
+
+    predictiveUpcomingTitle:
+      "Predictive notifications",
+
+    predictiveUpcomingSummary:
+      "Earlier awareness of developing glucose trends through discreet desktop " +
+      "notifications, while remaining complementary to your official CGM.",
+
     updatesNextEyebrow:
       "NEXT RELEASES",
 
@@ -173,6 +206,39 @@ const translations = {
 
     releaseDownload:
       "Scarica GlucoDesk",
+
+    upcomingReleaseTitle:
+      "Nightscout e notifiche predittive",
+
+    upcomingReleaseSummary:
+      "Due nuove funzionalità in arrivo su GlucoDesk, per ampliare " +
+      "la compatibilità CGM e la consapevolezza glicemica quotidiana.",
+
+    nightscoutUpcomingMarker:
+      "A BREVE",
+
+    nightscoutUpcomingBadge:
+      "Disponibile a breve",
+
+    nightscoutUpcomingTitle:
+      "Supporto Nightscout",
+
+    nightscoutUpcomingSummary:
+      "Collega GlucoDesk alla tua istanza Nightscout e usa glicemia live, " +
+      "storico locale ed esperienza desktop con un numero maggiore di configurazioni CGM.",
+
+    predictiveUpcomingMarker:
+      "DOPO",
+
+    predictiveUpcomingBadge:
+      "In sviluppo",
+
+    predictiveUpcomingTitle:
+      "Notifiche predittive",
+
+    predictiveUpcomingSummary:
+      "Una consapevolezza più precoce dell'andamento glicemico tramite notifiche " +
+      "desktop discrete, sempre complementari al tuo CGM ufficiale.",
 
     updatesNextEyebrow:
       "PROSSIME RELEASE",
